@@ -1,6 +1,6 @@
 ﻿using Grpc.Net.Client;
 using Google.Protobuf.WellKnownTypes;
-using CoreBankingTest.API.gRPC;
+using CoreBanking.API.gRPC;
 using Grpc.Core; // from your proto namespace
 
 namespace CoreBanking.GrpcClient

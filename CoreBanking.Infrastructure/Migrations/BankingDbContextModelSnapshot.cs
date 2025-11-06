@@ -74,7 +74,7 @@ namespace CoreBankingTest.DAL.Migrations
                             AccountNumber = "1000000001",
                             AccountType = "Checking",
                             CustomerId = new Guid("a1b2c3d4-1234-5678-9abc-123456789abc"),
-                            DateOpened = new DateTime(2025, 10, 16, 5, 7, 19, 23, DateTimeKind.Utc).AddTicks(6591),
+                            DateOpened = new DateTime(2025, 10, 17, 14, 57, 42, 247, DateTimeKind.Utc).AddTicks(6153),
                             IsActive = true,
                             IsDeleted = false
                         });
@@ -89,6 +89,13 @@ namespace CoreBankingTest.DAL.Migrations
                         .IsRequired()
                         .HasMaxLength(500)
                         .HasColumnType("nvarchar(500)");
+
+                    b.Property<string>("BVN")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("CreditScore")
+                        .HasColumnType("int");
 
                     b.Property<DateTime>("DateCreated")
                         .HasColumnType("datetime2");
@@ -142,15 +149,17 @@ namespace CoreBankingTest.DAL.Migrations
                         new
                         {
                             CustomerId = new Guid("a1b2c3d4-1234-5678-9abc-123456789abc"),
-                            Address = "13,Oshinowo street abule osho",
-                            DateCreated = new DateTime(2025, 10, 6, 5, 7, 19, 23, DateTimeKind.Utc).AddTicks(5909),
-                            DateOfBirth = new DateTime(2025, 10, 6, 5, 7, 19, 23, DateTimeKind.Utc).AddTicks(5922),
+                            Address = "Og0-Oluwa",
+                            BVN = "20000000000",
+                            CreditScore = 40,
+                            DateCreated = new DateTime(2025, 10, 7, 14, 57, 42, 247, DateTimeKind.Utc).AddTicks(5371),
+                            DateOfBirth = new DateTime(1995, 11, 6, 14, 57, 42, 247, DateTimeKind.Utc).AddTicks(5323),
                             Email = "alice.johnson@email.com",
                             FirstName = "Alice",
                             IsActive = true,
                             IsDeleted = false,
                             LastName = "Johnson",
-                            PhoneNumber = "08134570701"
+                            PhoneNumber = "555-0101"
                         });
                 });
 

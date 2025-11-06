@@ -148,14 +148,18 @@ namespace CoreBankingTest.DAL.Data
                 FirstName = "Alice",
                 LastName = "Johnson",
                 Email = "alice.johnson@email.com",
-                PhoneNumber = "08134570701",
+                PhoneNumber = "555-0101",
+                BVN = "20000000000",
+                Address="Og0-Oluwa",
+                CreditScore = 40,
+                DateOfBirth = DateTime.UtcNow.AddYears(-30),
                 DateCreated = DateTime.UtcNow.AddDays(-30),
                 IsActive = true,
-                Address = "13,Oshinowo street abule osho",
-                DateOfBirth= DateTime.UtcNow.AddDays(-30),
-                IsDeleted = false
+                IsDeleted = false,
             }
             );
+
+
 
 
 
