@@ -4,7 +4,7 @@ package corebanking;
 
 import "google/protobuf/timestamp.proto";
 
-option csharp_namespace = "CoreBankingTest.API.gRPC";
+option csharp_namespace = "CoreBanking.API.gRPC";
 
 // Account service definition
 service AccountService {
@@ -25,6 +25,7 @@ message AccountResponse {
     double balance = 3;
     string currency = 4;
     string customer_name = 5;
+    
     google.protobuf.Timestamp date_opened = 6;
     bool is_active = 7;
 }
