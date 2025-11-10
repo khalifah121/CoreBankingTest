@@ -10,6 +10,7 @@ namespace CoreBankingTest.CORE.Interfaces
     {
         Guid EventId { get; }
         DateTime OccurredOn { get; }
+
         string EventType { get; }
     }
 }
